@@ -1,8 +1,6 @@
-# Welcome to jupyterlab-json-magic
+# Welcome to jsonmagic
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Documentation Status](https://readthedocs.org/projects/None/badge/)](https://None.readthedocs.io/)
-[![codecov](https://codecov.io/none/None/None/branch/main/graph/badge.svg)](https://codecov.io/none/None/None)
 
 ## Installation
 
@@ -12,20 +10,23 @@ The Python package `jupyterlab_json_magic` can be installed from PyPI:
 python -m pip install jupyterlab_json_magic
 ```
 
-## Development installation
+## Usage
 
-If you want to contribute to the development of `jupyterlab_json_magic`, we recommend
-the following editable installation from this repository:
-
-```
-python -m pip install --editable .[tests]
-```
-
-Having done so, the test suite can be run using `pytest`:
+Within JupyterLab do:
 
 ```
-python -m pytest
+%load_ext jsonmagic
 ```
+
+Then, inspect any JSON-like data structure (nested dictionary/list etc) with:
+
+```
+%json data
+```
+
+Get a browsable output like this:
+
+![Example Output](screenshot.png)
 
 ## Acknowledgments
 

@@ -9,47 +9,29 @@ build-backend = "setuptools.build_meta"
 
 # This section provides general project metadata that is used across
 # a variety of build tools. Notably, the version specified here is the
-# single source of truth for jupyterlab_json_magic's version
+# single source of truth for jsonmagic's version
 [project]
-name = "jupyterlab_json_magic"
-description = "Add short description here"
+name = "jsonmagic"
+description = "A magic that displays an object using JupyterLab's rich display JSON renderer"
 readme = "README.md"
 maintainers = [
-    { name = "Dominic Kempf", email = "your@email.com" },
+    { name = "Dominic Kempf", email = "dominic.kempf@iwr.uni-heidelberg.de" },
 ]
 version = "0.0.1"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
-    "License :: OSI Approved :: MIT License",
 ]
 dependencies = [
+    "IPython",
 ]
-
-[project.optional-dependencies]
-tests = [
-    "pytest",
-    "pytest-cov",
-]
-docs = [
-    "sphinx",
-    "sphinx_mdinclude",
-    "sphinx_rtd_theme",
-]
-
 
 # The following section contains setuptools-specific configuration
 # options. For a full reference of available options, check the overview
 # at https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html
 [tool.setuptools]
 packages = [
-    "jupyterlab_json_magic",
-]
-
-# The following is the configuration for the pytest test suite
-[tool.pytest.ini_options]
-testpaths = [
-    "tests",
+    "jsonmagic",
 ]
