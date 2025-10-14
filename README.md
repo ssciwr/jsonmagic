@@ -12,7 +12,17 @@ python -m pip install jsonmagic
 
 ## Usage
 
-Within JupyterLab do:
+Usage is only meaningful within JupyterLab.
+
+You can do:
+
+```python
+from jsonmagic import view_json
+
+view_json(obj)
+```
+
+or alternatively use this as a line magic:
 
 ```
 %load_ext jsonmagic

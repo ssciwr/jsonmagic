@@ -10,6 +10,11 @@ class _view:
         return self.data
 
 
+def view_json(data):
+    """Show JSON-like data in JupyterLab rich display"""
+    return _view(data)
+
+
 def load_ipython_extension(ipython):
     """This function is called automatically by `%load_ext"""
 
