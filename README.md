@@ -1,6 +1,7 @@
 # Welcome to jsonmagic
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PyPI Release](https://img.shields.io/pypi/v/jsonmagic.svg)](https://pypi.org/project/jsonmagic)
 
 ## Installation
 
