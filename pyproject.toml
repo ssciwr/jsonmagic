@@ -17,7 +17,7 @@ readme = "README.md"
 maintainers = [
     { name = "Dominic Kempf", email = "dominic.kempf@iwr.uni-heidelberg.de" },
 ]
-version = "0.0.2"
+version = "0.0.3"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 classifiers = [

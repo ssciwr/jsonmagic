@@ -1,6 +1,5 @@
-This is the list of copyright holders of jupyterlab-json-magic.
+This is the list of copyright holders of jsonmagic.
 
 For information on the license, see LICENSE.md.
-
 
 * Dominic Kempf, 2025

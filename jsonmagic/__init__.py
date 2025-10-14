@@ -1,1 +1,1 @@
-from jupyterlab_json_magic.magic import load_ipython_extension, view_json
+from jsonmagic.magic import load_ipython_extension, view_json
