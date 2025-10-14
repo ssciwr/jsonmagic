@@ -36,7 +36,7 @@ Then, inspect any JSON-like data structure (nested dictionary/list etc) with:
 
 Get a browsable output like this:
 
-![Example Output](screenshot.png)
+![Example Output](https://github.com/ssciwr/jsonmagic/blob/main/screenshot.png)
 
 ## Acknowledgments
 
